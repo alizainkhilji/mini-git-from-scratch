@@ -1,0 +1,13 @@
+{
+  "name": "mini-git-from-scratch",
+  "version": "1.0.0",
+  "description": "Git from scratch: content-addressable object store, blobs, trees, commits, index, log, checkout and status",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.js"
+  },
+  "license": "MIT",
+  "author": "Ali Zain"
+}
